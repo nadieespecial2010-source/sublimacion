@@ -529,7 +529,113 @@
       .how-grid { grid-template-columns: 1fr; }
       .section { padding: 38px 0; }
     }
-  </style>
+  </style> <style>
+  :root {
+    --fondo: #f8f7f2;
+    --panel: #ffffff;
+    --panel-claro: #f2f5f8;
+    --texto: #172033;
+    --suave: #657287;
+    --celeste: #32bacb;
+    --rosa: #d95da3;
+    --dorado: #e6b94c;
+    --borde: rgba(23, 32, 51, .13);
+  }
+
+  body {
+    background: var(--fondo);
+    color: var(--texto);
+  }
+
+  .topbar {
+    background: rgba(255, 255, 255, .94);
+    border-bottom-color: var(--borde);
+  }
+
+  .brand img,
+  .brand-fallback {
+    background: #0b1020;
+  }
+
+  .hero-visual {
+    background:
+      radial-gradient(circle at 50% 45%, rgba(217, 93, 163, .15), transparent 10rem),
+      linear-gradient(145deg, #fff, #edf6f7);
+    border-color: var(--borde);
+  }
+
+  .hero-orb {
+    background: linear-gradient(135deg, #172033, #263957);
+    border-color: rgba(23, 32, 51, .16);
+  }
+
+  .floating-label {
+    background: rgba(255, 255, 255, .94);
+    color: var(--texto);
+    border-color: var(--borde);
+    box-shadow: 0 8px 25px rgba(23, 32, 51, .08);
+  }
+
+  .product-card,
+  .controls,
+  .preview-panel,
+  .info-card {
+    background: var(--panel);
+    border-color: var(--borde);
+    box-shadow: 0 8px 26px rgba(23, 32, 51, .05);
+  }
+
+  .product-card:hover {
+    background: #fbfeff;
+    border-color: var(--celeste);
+  }
+
+  .field select,
+  .field input[type="file"] {
+    background: #fff;
+    color: var(--texto);
+    border-color: var(--borde);
+  }
+
+  .person-area,
+  .object-card {
+    background:
+      radial-gradient(circle at center, rgba(50, 186, 203, .10), transparent 60%),
+      #f3f6f8;
+    border-color: var(--borde);
+  }
+
+  .photo-placeholder,
+  .small-note {
+    color: var(--suave);
+  }
+
+  .privacy-note {
+    background: #edf9fa;
+    color: #304456;
+  }
+
+  .preview-badge {
+    background: #fffaf0;
+  }
+
+  details {
+    border-bottom-color: var(--borde);
+  }
+
+  .footer {
+    border-top-color: var(--borde);
+  }
+
+  .button-secondary {
+    color: var(--texto);
+    border-color: var(--borde);
+  }
+
+  .button-secondary:hover {
+    background: #fff;
+  }
+</style>
 </head>
 
 <body>
