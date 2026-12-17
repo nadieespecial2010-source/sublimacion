@@ -4,7 +4,7 @@ import { buildWhatsAppUrl } from "./whatsapp.js";
 
 // Escribe tu número con código de país, solo dígitos.
 // Ejemplo de formato para Perú: 51987654321
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "+584242196141";
 
 const editor = initEditor();
 const productSelect = document.getElementById("productSelect");
